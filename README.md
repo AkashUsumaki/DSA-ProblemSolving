@@ -8,6 +8,7 @@ Automated LeetCode solutions using and Java
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0128-longest-consecutive-sequence) |
 | [0643-maximum-average-subarray-i](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0643-maximum-average-subarray-i) |
+| [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 ## Hash Table
 |  |
 | ------- |
@@ -20,4 +21,5 @@ Automated LeetCode solutions using and Java
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0643-maximum-average-subarray-i) |
+| [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 <!---LeetCode Topics End-->
