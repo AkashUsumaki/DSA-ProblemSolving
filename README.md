@@ -12,6 +12,7 @@ Automated LeetCode solutions using and Java
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0128-longest-consecutive-sequence) |
 ## Union-Find
 |  |
@@ -25,6 +26,7 @@ Automated LeetCode solutions using and Java
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0069-sqrtx) |
 ## Recursion
@@ -39,4 +41,8 @@ Automated LeetCode solutions using and Java
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0069-sqrtx) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
