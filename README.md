@@ -29,6 +29,7 @@ Automated LeetCode solutions using and Java
 | [0013-roman-to-integer](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0069-sqrtx) |
+| [2235-add-two-integers](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/2235-add-two-integers) |
 ## Recursion
 |  |
 | ------- |
