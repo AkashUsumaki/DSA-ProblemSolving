@@ -6,6 +6,7 @@ Automated LeetCode solutions using and Java
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0011-container-with-most-water) |
 | [0128-longest-consecutive-sequence](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0643-maximum-average-subarray-i](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0643-maximum-average-subarray-i) |
@@ -52,10 +53,15 @@ Automated LeetCode solutions using and Java
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0011-container-with-most-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0977-squares-of-a-sorted-array) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
