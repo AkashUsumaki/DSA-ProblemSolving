@@ -7,6 +7,7 @@ Automated LeetCode solutions using and Java
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0015-3sum) |
 | [0128-longest-consecutive-sequence](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0643-maximum-average-subarray-i](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0643-maximum-average-subarray-i) |
@@ -55,12 +56,14 @@ Automated LeetCode solutions using and Java
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0881-boats-to-save-people](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0015-3sum) |
 | [0881-boats-to-save-people](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkashUsumaki/DSA-ProblemSolving/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
